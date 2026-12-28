@@ -125,6 +125,7 @@ gaddchannel_created_voice: "Sprachkanal erstellt!"
 gaddchannel_created_text: "Textkanal erstellt!"
 
 # Fehlermeldungen:
+server_only: "Diesen Befehl kannst du nur auf einem Server verwenden."
 cmd_not_found: "Befehl nicht gefunden. Siehe `!help` für alle Befehle."
 bad_args: "Korrekte Verwendung: {pre}{cmd} {sig}"
 unexpected_error: "Unerwarteter Fehler."

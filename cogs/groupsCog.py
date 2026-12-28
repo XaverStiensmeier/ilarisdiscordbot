@@ -24,6 +24,11 @@ class GroupCommands(Cog):
     def __init__(self, bot: Bot):
         self.bot = bot
 
+    async def cog_check(self, ctx: Context) -> bool:
+        if ctx.guild is None:
+            raise commands.NoPrivateMessage()
+        return True
+
     @command(help=msg["gcreate_help"], aliases=['gneu'])
     async def gcreate(self, 
         ctx: Context, 

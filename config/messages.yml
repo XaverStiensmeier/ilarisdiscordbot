@@ -144,6 +144,7 @@ gaddchannel_created_voice: "Created voice channel!"
 gaddchannel_created_text: "Created text channel!"
 
 # errors:
+server_only: "You can only use this command on a server."
 cmd_not_found: "Command not found. See `!help` for all commands."
 bad_args: "Correct Usage: {pre}{cmd} {sig}"
 unexpected_error: "Unexpected Error."
