@@ -58,6 +58,10 @@ async def on_message(ctx):
 
 @bot.event
 async def on_command_error(ctx, error):
+    # Group commands such as gcreate have their own argument error handlers.
+    if isinstance(error, commands.NoPrivateMessage):
+        await ctx.send(msg["server_only"])
+        return
     if ctx.command and ctx.command.has_error_handler():
         return  # Do not handle commands that have their own handler
     logging.debug(traceback.format_exc())
